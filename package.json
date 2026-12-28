@@ -1,0 +1,11 @@
+{
+  "name": "chatter-sales-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local sales tracker for chatting shifts",
+  "scripts": {
+    "start": "node --no-warnings server/server.js",
+    "build": "cd client && npm install && npm run build"
+  },
+  "engines": { "node": ">=22.13" }
+}

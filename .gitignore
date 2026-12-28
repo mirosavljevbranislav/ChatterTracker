@@ -1,0 +1,15 @@
+node_modules/
+data/
+*.db
+*.db-wal
+*.db-shm
+node/
+Claude outputs/
+*.zip
+# personal one-time import of old sheets
+server/missing-sales.json
+server/import-missing.js
+import-sales.bat
+# unused leftovers from the first build
+public/assets/index-*
+.DS_Store
